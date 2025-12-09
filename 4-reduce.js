@@ -1,7 +1,7 @@
 // ===================================
 // DATASET: Music Streaming App
 // ===================================
-
+// reduce combines the elements of an array and does a mathematical operation on each.
 const songs = [
   { title: "As It Was", artist: "Harry Styles", plays: 1500000, year: 2022 },
   { title: "Anti-Hero", artist: "Taylor Swift", plays: 2000000, year: 2022 },
@@ -50,4 +50,3 @@ console.log(songsFrom2022);
 
 // Task 3: Find the highest play count
 // Hint: Start with 0, compare each song's plays to current max
-

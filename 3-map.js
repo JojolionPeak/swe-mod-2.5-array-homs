@@ -1,7 +1,7 @@
 // ===================================
 // DATASET: Music Streaming App
 // ===================================
-
+// map creates and returns a copy of the array with updated values
 const songs = [
   { title: "As It Was", artist: "Harry Styles", plays: 1500000, year: 2022 },
   { title: "Anti-Hero", artist: "Taylor Swift", plays: 2000000, year: 2022 },
@@ -47,4 +47,3 @@ console.log(simplifiedSongs);
 
 // Task 3: Create an array of strings: "As It Was (2022)"
 // Format: title followed by year in parentheses
-

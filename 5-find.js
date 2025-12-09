@@ -1,7 +1,7 @@
 // ===================================
 // DATASET: Music Streaming App
 // ===================================
-
+// find returns the value of the element that passes a condition
 const songs = [
   { title: "As It Was", artist: "Harry Styles", plays: 1500000, year: 2022 },
   { title: "Anti-Hero", artist: "Taylor Swift", plays: 2000000, year: 2022 },

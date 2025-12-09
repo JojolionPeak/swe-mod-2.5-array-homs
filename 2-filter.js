@@ -1,7 +1,7 @@
 // ===================================
 // DATASET: Music Streaming App
 // ===================================
-
+// filter creates a new array with the elements of the inputted array that pass a given condition
 const songs = [
   { title: "As It Was", artist: "Harry Styles", plays: 1500000, year: 2022 },
   { title: "Anti-Hero", artist: "Taylor Swift", plays: 2000000, year: 2022 },
@@ -39,7 +39,3 @@ console.log(harryStylesSongs);
 
 // Task 3: Get all songs NOT by Harry Styles
 // Hint: Use !== for "not equal"
-
-
-
-
